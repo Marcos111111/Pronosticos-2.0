@@ -44,9 +44,9 @@ CAMPOS = [
         "lon": -64.000676
     },
     {
-        "nombre": "Palloni",
-        "lat": -34.255080, 
-        "lon": -63.551181
+        "nombre": "La Ramada",
+        "lat": -34.282629, 
+        "lon": -63.645231
     }
 ]
 
