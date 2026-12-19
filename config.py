@@ -47,6 +47,11 @@ CAMPOS = [
         "nombre": "La Ramada",
         "lat": -34.282629, 
         "lon": -63.645231
+    },
+    {
+        "nombre": "Candelaria",
+        "lat": -32.061897,  
+        "lon": -65.832934
     }
 ]
 
